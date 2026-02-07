@@ -1,0 +1,20 @@
+<body style="background-color: #fff5f5; font-family: 'Segoe UI', sans-serif; text-align: center; color: #4a1a1a;">
+
+  <section style="padding: 100px 20px;">
+    <span style="font-size: 50px;">🌹</span>
+    <h1 style="font-size: 3rem; margin-top: 10px;">Hey [Name], Happy Valentine's Day.</h1>
+    <p style="font-size: 1.2rem; color: #a05252; max-width: 600px; margin: 20px auto;">
+      I wanted to build something as unique as you are. Here’s a few reasons why you're my favorite human...
+    </p>
+    
+    <div style="margin-top: 40px;">
+      <button style="background-color: #ff4d6d; color: white; border: none; padding: 15px 30px; border-radius: 50px; font-weight: bold; cursor: pointer; margin: 10px;">
+        Accept Date Invite
+      </button>
+      <button style="background-color: transparent; border: 2px solid #ff4d6d; color: #ff4d6d; padding: 15px 30px; border-radius: 50px; font-weight: bold; cursor: pointer; margin: 10px;">
+        See Our Memories
+      </button>
+    </div>
+  </section>
+
+</body>
